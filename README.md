@@ -1,5 +1,5 @@
 
-# Head Pose Estimation with VisionTransformer-Mamba Decoder, Distillation and Pruning
+# TranMambaV：Head Pose Estimation with VisionTransformer-Mamba Decoder, Distillation and Pruning
 
 
 ## Overview
